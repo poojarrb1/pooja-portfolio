@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pooja Singh | Portfolio</title>
+
+<style>
+/* ---------- FONTS ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --card: #f5f5f5;
+    --accent: #0066ff;
+}
+
+.dark {
+    --bg: #1a1a1a;
+    --text: #ffffff;
+    --card: #2c2c2c;
+    --accent: #4b8bff;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--card);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+}
+
+.toggle-btn {
+    padding: 10px 18px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+    padding: 60px 40px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+    background: var(--card);
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+/* ---------- CONTACT ---------- */
+.contact a {
+    display: block;
+    color: var(--accent);
+    margin-bottom: 8px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--card);
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Pooja Singh</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <button class="toggle-btn" onclick="toggleTheme()">Toggle Theme</button>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <h2>Hello, I'm <strong>Pooja Singh</strong></h2>
+    <p>Data Analyst | Business Analyst | AI Engineer</p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p style="max-width: 900px; margin: auto; text-align:center; font-size:18px;">
+        I am a passionate Data Analyst, Business Analyst, and AI Engineer with experience in
+        creating analytical dashboards, performing business case studies, building predictive AI models,
+        and implementing automation using cloud and DevOps tools.  
+        I combine analytics + machine learning + business understanding to deliver insights and 
+        end-to-end data solutions.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="card">
+        <h3>Technical Skills</h3>
+        <p>Python, Pandas, NumPy, SQL, Machine Learning, Deep Learning, Power BI, Excel, Tableau, AWS, Ansible, HTML/CSS/JS</p>
+    </div>
+
+    <div class="card">
+        <h3>Core Strengths</h3>
+        <p>Data Cleaning, EDA, Dashboarding, Business Analysis, Predictive Modeling, AI Automation, Cloud Services</p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="card">
+        <h3>HR Analytics using Python</h3>
+        <p>Performed EDA, identified attrition factors, and built ML model to predict employee churn.</p>
+        <a href="#">View Project →</a>
+    </div>
+
+    <div class="card">
+        <h3>Power BI E-Commerce Dashboard</h3>
+        <p>Designed KPI dashboards with insights on sales, profit, customers, and forecasting.</p>
+        <a href="#">View Dashboard →</a>
+    </div>
+
+    <div class="card">
+        <h3>Ansible Automation Project</h3>
+        <p>Automated server configuration & deployments using custom YAML playbooks.</p>
+        <a href="#">View Code →</a>
+    </div>
+
+    <div class="card">
+        <h3>AWS Data Pipeline (S3 → Glue → Athena)</h3>
+        <p>Built ETL pipeline converting raw → transformed data with serverless querying.</p>
+        <a href="#">View Architecture →</a>
+    </div>
+
+    <div class="card">
+        <h3>AI / ML Project</h3>
+        <p>End-to-end Machine Learning model with business explanation.</p>
+        <a href="#">View ML Project →</a>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact" style="text-align:center;">
+        <a href="mailto:poojasinghrrb1@gmail.com">📧 Email: poojasinghrrb1@gmail.com</a>
+        <a href="https://linkedin.com/in/pooja-singh-p2002" target="_blank">🔗 LinkedIn</a>
+        <a href="#">💻 GitHub (add your link)</a>
+    </div>
+</section>
+
+<footer>
+    © 2025 Pooja Singh — All Rights Reserved
+</footer>
+
+<script>
+function toggleTheme() {
+    document.body.classList.toggle('dark');
+}
+</script>
+
+</body>
+</html>
